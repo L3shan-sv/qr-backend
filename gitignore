@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# Migrations (optional, if you want to ignore)
+#migrations/
+
+# OS files
+.DS_Store
